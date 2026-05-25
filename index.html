@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a class="logo" href="#" id="navLogo"></a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          id="navToggle"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-label="Introduction">
+        <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="hero-eyebrow" id="heroEyebrow"></p>
+            <h1 class="hero-title" id="heroTitle"></h1>
+            <p class="hero-sub" id="heroSub"></p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" id="heroPrimary" href="#contact"></a>
+              <a class="btn btn-ghost" id="heroSecondary" href="#"></a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-visual-frame"></div>
+          </div>
+        </div>
+        <a class="scroll-hint" href="#services" aria-label="Scroll to services">
+          <span class="scroll-hint-line"></span>
+        </a>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="container">
+          <header class="section-head" data-animate>
+            <p class="section-eyebrow" id="servicesEyebrow"></p>
+            <h2 class="section-title" id="servicesTitle"></h2>
+          </header>
+          <div class="services-grid" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="about-row about-row--normal" data-animate>
+            <div class="about-text">
+              <p class="section-eyebrow" id="aboutEyebrowA"></p>
+              <h2 class="about-title" id="aboutTitleA"></h2>
+              <p class="about-body" id="aboutBodyA"></p>
+            </div>
+            <div class="about-media">
+              <div class="about-media-inner">
+                <img id="aboutImgA" src="" alt="" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="about-row about-row--reverse" data-animate>
+            <div class="about-text">
+              <p class="section-eyebrow" id="aboutEyebrowB"></p>
+              <h2 class="about-title" id="aboutTitleB"></h2>
+              <p class="about-body" id="aboutBodyB"></p>
+            </div>
+            <div class="about-media">
+              <div class="about-media-inner">
+                <img id="aboutImgB" src="" alt="" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-wrap" id="gallery">
+        <div class="container">
+          <header class="section-head" data-animate>
+            <p class="section-eyebrow" id="galleryEyebrow"></p>
+            <h2 class="section-title" id="galleryTitle"></h2>
+          </header>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <header class="section-head section-head--center" data-animate>
+            <p class="section-eyebrow" id="testimonialsEyebrow"></p>
+            <h2 class="section-title" id="testimonialsTitle"></h2>
+          </header>
+          <div class="testimonials-track" id="testimonialsGrid"></div>
+        </div>
+      </section>
+
+      <section class="cta-banner" id="cta" data-animate>
+        <div class="cta-banner-inner container">
+          <div class="cta-copy">
+            <h2 class="cta-title" id="ctaTitle"></h2>
+          </div>
+          <a class="btn btn-light btn-lg" id="ctaBtn" href="#"></a>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-intro" data-animate>
+            <p class="section-eyebrow" id="contactEyebrow"></p>
+            <h2 class="section-title" id="contactHeading"></h2>
+            <p class="contact-sub" id="contactSub"></p>
+          </div>
+          <div class="contact-cards" data-animate>
+            <article class="contact-card">
+              <h3 class="contact-card-title">Phone</h3>
+              <a class="contact-value" id="contactPhone" href="tel:"></a>
+            </article>
+            <article class="contact-card">
+              <h3 class="contact-card-title">Address</h3>
+              <p class="contact-value" id="contactAddress"></p>
+            </article>
+            <article class="contact-card">
+              <h3 class="contact-card-title">Hours</h3>
+              <p class="contact-value" id="contactHours"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="siteFooter">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo" id="footerLogo"></span>
+          <p class="footer-tag" id="footerTag"></p>
+        </div>
+        <p class="footer-copy" id="footerCopy"></p>
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      id="whatsappBtn"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M16.003 4C9.385 4 4 9.373 4 15.979c0 2.293.593 4.527 1.708 6.488L4 28l5.724-1.654a11.97 11.97 0 006.266 1.633h.005c6.618 0 12.005-5.373 12.005-12 0-3.205-1.247-6.218-3.514-8.473A11.869 11.869 0 0016.003 4zm0 2.182c5.416 0 9.822 4.395 9.822 9.797 0 5.405-4.406 9.803-9.828 9.803a9.76 9.76 0 01-4.973-1.357l-.356-.212-3.091.894.838-3.012-.235-.373a9.717 9.717 0 01-1.507-5.182c0-5.402 4.406-9.797 9.823-9.797zm5.637 13.457c-.307-.154-1.816-.895-2.098-.996-.282-.103-.487-.154-.692.154-.205.307-.793.995-.972 1.199-.179.205-.358.231-.665.077-.307-.154-1.296-.477-2.47-1.521-.913-.813-1.53-1.816-1.709-2.124-.179-.307-.019-.473.134-.627.138-.138.307-.358.461-.537.154-.179.205-.307.307-.512.103-.205.051-.384-.026-.538-.077-.154-.692-1.668-.949-2.286-.25-.603-.503-.521-.692-.532l-.59-.01c-.205 0-.538.077-.821.384-.282.307-1.078 1.054-1.078 2.573 0 1.519 1.104 2.995 1.257 3.201.154.205 2.175 3.327 5.272 4.665.737.318 1.312.508 1.761.651.74.235 1.416.202 1.949.123.594-.089 1.816-.742 2.073-1.458.257-.716.257-1.332.179-1.458-.077-.128-.282-.205-.59-.359z"
+        />
+      </svg>
+    </a>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      hidden
+    >
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">
+        ×
+      </button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
